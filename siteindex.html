@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ТОВ «КіберВарта»</title>
+    <style>
+        /* CSS стилі для оформлення сайту */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #f4f7f6; color: #333; }
+        header { background-color: #2c3e50; color: white; padding: 20px 0; text-align: center; }
+        header img { max-height: 80px; margin-bottom: 10px; }
+        header h1 { margin: 0; font-size: 2em; }
+        nav { background-color: #34495e; text-align: center; padding: 10px 0; position: sticky; top: 0; z-index: 1000; }
+        nav a { color: white; text-decoration: none; padding: 10px 20px; margin: 0 5px; border-radius: 5px; transition: background-color 0.3s; }
+        nav a:hover { background-color: #1abc9c; }
+        .container { max-width: 900px; margin: 20px auto; padding: 20px; background: white; box-shadow: 0 4px 8px rgba(0,0,0,0.1); border-radius: 8px; }
+        section { display: none; margin-bottom: 30px; }
+        section.active { display: block; } /* Показувати тільки активну секцію */
+        h2 { border-bottom: 2px solid #1abc9c; padding-bottom: 10px; color: #2c3e50; }
+        p { line-height: 1.6; margin-bottom: 15px; }
+        .profile-info ul { list-style-type: none; padding: 0; }
+        .profile-info li { padding: 10px 0; border-bottom: 1px solid #eee; }
+        .profile-info li strong { color: #2c3e50; }
+        .work-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin-top: 20px; }
+        .work-gallery img { width: 100%; border-radius: 5px; border: 1px solid #ddd; transition: transform 0.3s; }
+        .work-gallery img:hover { transform: scale(1.05); cursor: pointer; }
+        .download-btn { display: inline-block; padding: 12px 24px; background-color: #1abc9c; color: white; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 20px; }
+        .download-btn:hover { background-color: #16a085; }
+        footer { text-align: center; padding: 20px; background-color: #2c3e50; color: white; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="Логотип ТОВ «КіберВарта»">
+    <h1>ТОВ «КіберВарта»</h1>
+    <p>Надійний захист у цифровому просторі</p>
+</header>
+
+<nav>
+    <a href="#golovna" onclick="showSection('golovna')">ГОЛОВНА</a>
+    <a href="#pro-mene" onclick="showSection('pro-mene')">ПРО МЕНЕ</a>
+    <a href="#zakhoplennya" onclick="showSection('zakhoplennya')">МОЇ ЗАХОПЛЕННЯ</a>
+    <a href="#roboty" onclick="showSection('roboty')">МОЇ РОБОТИ</a>
+</nav>
+
+<div class="container">
+    <section id="golovna" class="active">
+        <h2>ГОЛОВНА</h2>
+        <p>Сучасний світ повністю покладається на комп'ютерні технології та хмарні обчислення. Проте разом із розвитком інновацій зростає і кількість кіберзагроз, які можуть поставити під удар конфіденційність ваших персональних даних та стабільність бізнес-процесів.</p>
+        <p>Компанія «КіберВарта» пропонує комплексні рішення для захисту ІТ-інфраструктури. Ми спеціалізуємося на аудиті безпеки, виявленні вразливостей у програмному забезпеченні та впровадженні передових протоколів шифрування, що гарантують цілісність вашої інформації.</p>
+        <p>Наша місія — створити безпечний цифровий простір, де кожен користувач може бути впевненим у захищеності своїх цифрових активів. Ми віримо, що превентивні заходи та постійний моніторинг є ключем до успішної протидії будь-яким хакерським атакам.</p>
+    </section>
+
+    <section id="pro-mene">
+        <h2>ПРО МЕНЕ</h2>
+        <div class="profile-info">
+            <ul>
+                <li><strong>ПІБ:</strong> Іванов Іван Іванович</li>
+                <li><strong>Місце навчання:</strong> Національний університет кібербезпеки</li>
+                <li><strong>Форма навчання:</strong> Денна</li>
+                <li><strong>Спеціальність:</strong> 125 Кібербезпека</li>
+                <li><strong>Група:</strong> КБ-21-1</li>
+                <li><strong>Номер залікової книжки:</strong> 12345678</li>
+            </ul>
+        </div>
+        <h3>Коротка автобіографія</h3>
+        <p>Захоплююся технологіями захисту даних та системним адмініструванням. Прагну стати експертом у сфері кібербезпеки та допомагати бізнесу захищати свої цифрові активи.</p>
+    </section>
+
+    <section id="zakhoplennya">
+        <h2>МОЇ ЗАХОПЛЕННЯ</h2>
+        <p>На власний розсуд, ви можете додати сюди текст та зображення ваших хобі. Наприклад:</p>
+        <ul>
+            <li>Вивчення мов програмування (Python, C++).</li>
+            <li>Участь у змаганнях зі спортивного програмування.</li>
+            <li>Криптографія та етичний хакінг.</li>
+            <li>Читання фахової літератури.</li>
+        </ul>
+    </section>
+
+    <section id="roboty">
+        <h2>МОЇ РОБОТИ</h2>
+        <h3>Індивідуальна робота № 1</h3>
+        <p>Нижче наведено знімки екрану з виконанням завдань кейсу:</p>
+        <div class="work-gallery">
+            <img src="pechatka.png" alt="Скріншот логотипа та печатки">
+            <img src="blank1.png" alt="Скріншот фірмового бланка">
+<img src="blank2.png" alt="Скріншот фірмового бланка">
+<img src="blank3.png" alt="Скріншот фірмового бланка">
+            <img src="baza.png" alt="Скріншот бази даних">
+            <img src="logo.png" alt="Скріншот логотипу">
+        </div>
+        <p>Ви можете завантажити повний документ роботи за посиланням нижче:</p>
+        <a href="ВСТАВТЕ_ТУТ_ПОСИЛАННЯ_НА_GOOGLE_ДИСК" class="download-btn" download>📥 Завантажити документ</a>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2026 ТОВ «КіберВарта». Усі права захищено.</p>
+</footer>
+
+<script>
+    // JavaScript для перемикання між секціями сайту
+    function showSection(sectionId) {
+        // Приховати всі секції
+        const sections = document.querySelectorAll('section');
+        sections.forEach(section => {
+            section.classList.remove('active');
+        });
+
+        // Показати вибрану секцію
+        const activeSection = document.getElementById(sectionId);
+        if (activeSection) {
+            activeSection.classList.add('active');
+        }
+    }
+</script>
+
+</body>
+</html>
